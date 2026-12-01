@@ -81,11 +81,7 @@ Sprint Goal болон Planning Poker тэмдэглэл нь [`lab3`](./lab3) �
 - Sprint-ийн явцад User Story-ийн төлөвийг `TODO`, `In Progress`, `Done` болгон шинэчлэх
 - Дараагийн Sprint-д US-06, US-07, US-11 болон US-12-ыг төлөвлөх
 
-## Анхаарах зүйл
 
-US-05-ийн Story Point нь зарим баримтад `2`, Planning Poker болон Sprint Backlog-т
-`3` гэж бичигдсэн байна. Эцсийн тайлан өгөхөөс өмнө бүх баримт болон CSV файлд нэг
-ижил утгыг ашиглан засварлах шаардлагатай.
 
 source: readme-update
 target: master
