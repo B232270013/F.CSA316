@@ -16,5 +16,3 @@ docs link = https://docs.google.com/document/d/117xW3mew3uKfxu8KQw4i8j0noch87lYA
 
 Lab 2-ын Product Backlog дээр суурилсан Story Point үнэлгээ, Sprint 1 Backlog, Sprint Goal болон Planning Poker тэмдэглэл нь [`lab3`](./lab3) хавтаст байна.
 
-Түр нэмэлт мөр.
-
